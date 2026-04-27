@@ -1,0 +1,30 @@
+{
+  "projectName": "cost-control-management-system",
+  "template": "management",
+  "projectCategory": {
+    "id": "web",
+    "displayName": "Web Application",
+    "description": "Browser-based projects with frontend, backend APIs, database, Docker, documentation, and screenshots."
+  },
+  "stack": {
+    "id": "html-springboot",
+    "displayName": "HTML + Tailwind + Spring Boot",
+    "frontend": "html-tailwind",
+    "frontendDisplayName": "HTML + Tailwind",
+    "backend": "springboot",
+    "starter": "html-springboot-starter",
+    "status": "implemented"
+  },
+  "database": {
+    "id": "sqlite",
+    "displayName": "SQLite",
+    "typeormType": "sqlite",
+    "driverPackage": "sqlite3",
+    "dockerService": null,
+    "dockerImage": null,
+    "defaultPort": 0,
+    "hostPort": 0,
+    "status": "implemented"
+  },
+  "generatedAt": "2026-04-27T03:06:28.270Z"
+}
